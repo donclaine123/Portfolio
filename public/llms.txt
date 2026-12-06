@@ -44,6 +44,34 @@ Mark Alexis Batis is a Full Stack Developer and Computer Science Graduate based 
 - **Key Features**: Session-based student attendance verification, encrypted authentication, section management, exportable attendance reports.
 - **Live Demo**: https://eazyattend.netlify.app/
 
+### 5. Freedom Wall
+- **Category**: Social Web App
+- **Platform**: Web (Next.js, TypeScript, Tailwind CSS, Supabase)
+- **Key Features**: A public message wall where visitors can share short messages and photos without creating an account. The feed updates as new posts arrive.
+- **Live Demo**: https://freedomwall-three.vercel.app/
+- **Repository**: https://github.com/donclaine123/FreedomWall
+
+### 6. JobTracker
+- **Category**: Productivity
+- **Platform**: Web (Next.js, TypeScript, Tailwind CSS, Supabase)
+- **Key Features**: A private dashboard for tracking job applications, updating statuses directly in the table, and keeping notes in one place.
+- **Live Demo**: https://alex-jobtracker.vercel.app/
+- **Repository**: https://github.com/donclaine123/JobTracker
+
+### 7. The Little Game Club — Tic-Tac-Toe
+- **Category**: Multiplayer Web Game
+- **Platform**: Web (Next.js, TypeScript, Supabase Realtime, PostgreSQL)
+- **Key Features**: A two-player tic-tac-toe game for sharing one screen or playing online in a private room with a join code.
+- **Live Demo**: https://tictactoe-lake-eta.vercel.app/
+- **Repository**: https://github.com/donclaine123/TicTacToe
+
+### 8. Marketplace
+- **Category**: E-Commerce
+- **Platform**: Web (Next.js, TypeScript, Supabase, Stripe Connect)
+- **Key Features**: A neighborhood marketplace with photo listings, search, category browsing, and buyer inquiries. Stripe Connect supports seller onboarding and checkout in its sandbox.
+- **Live Demo**: https://marketplace-lyart-three.vercel.app/
+- **Repository**: https://github.com/donclaine123/MarketPlace
+
 ## Contact & Collaboration
 Mark Alexis Batis is available for full-time software engineering roles, contract development, and select freelance projects.
 - **Email**: markalexisbatis@gmail.com

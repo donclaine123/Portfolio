@@ -195,6 +195,42 @@ const jsonLd = {
     },
     {
       "@type": "SoftwareApplication",
+      name: "Freedom Wall",
+      operatingSystem: "Web",
+      applicationCategory: "SocialNetworkingApplication",
+      description: "A public message wall where visitors can share short messages and photos without creating an account. The feed updates as new posts arrive.",
+      url: "https://freedomwall-three.vercel.app/",
+      author: { "@id": "https://markalexisbatis.vercel.app/#person" },
+    },
+    {
+      "@type": "SoftwareApplication",
+      name: "JobTracker",
+      operatingSystem: "Web",
+      applicationCategory: "ProductivityApplication",
+      description: "A private dashboard for tracking job applications, updating statuses directly in the table, and keeping notes in one place.",
+      url: "https://alex-jobtracker.vercel.app/",
+      author: { "@id": "https://markalexisbatis.vercel.app/#person" },
+    },
+    {
+      "@type": "SoftwareApplication",
+      name: "The Little Game Club — Tic-Tac-Toe",
+      operatingSystem: "Web",
+      applicationCategory: "GameApplication",
+      description: "A two-player tic-tac-toe game for sharing one screen or playing online in a private room with a join code.",
+      url: "https://tictactoe-lake-eta.vercel.app/",
+      author: { "@id": "https://markalexisbatis.vercel.app/#person" },
+    },
+    {
+      "@type": "SoftwareApplication",
+      name: "Marketplace",
+      operatingSystem: "Web",
+      applicationCategory: "ShoppingApplication",
+      description: "A neighborhood marketplace with photo listings, search, category browsing, and buyer inquiries. Stripe Connect supports seller onboarding and checkout in its sandbox.",
+      url: "https://marketplace-lyart-three.vercel.app/",
+      author: { "@id": "https://markalexisbatis.vercel.app/#person" },
+    },
+    {
+      "@type": "SoftwareApplication",
       name: "Pocket — Penny Journal",
       operatingSystem: "Android",
       applicationCategory: "FinanceApplication",
@@ -282,7 +318,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full bg-white dark:bg-[#090a0f] text-zinc-900 dark:text-zinc-100 font-sans antialiased selection:bg-black selection:text-white dark:selection:bg-white dark:selection:text-black transition-colors duration-300">
-        <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
+        <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
           <LenisProvider>
             {children}
           </LenisProvider>

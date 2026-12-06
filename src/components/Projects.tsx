@@ -154,6 +154,83 @@ export default function Projects() {
       ]
     },
     {
+      id: "qr-attendance",
+      title: "QR Code Attendance & Monitoring System",
+      role: "Lead Full Stack Developer",
+      company: "Thesis Project • St. Clare College",
+      timeline: "January – May 2026",
+      industry: "Real-time Monitoring",
+      description: "Faculty attendance tracking was a manual, paper-based bottleneck. I engineered a real-time QR Code ecosystem that transformed the workflow into a secure, instant monitoring system.",
+      problem: "Faculty attendance tracking in academic institutions previously relied on manual pen-and-paper sign-ins and biometric queues. This caused administrative delays, lack of live visibility, proxy sign-ins, and inaccurate attendance records during audits.",
+      solution: "Engineered an end-to-end real-time QR Code monitoring ecosystem. Faculty members scan dynamic verification QR codes, which instantly transmit attendance events through Socket.IO WebSockets directly to an administrative dashboard backed by PostgreSQL.",
+      features: [
+        "Sub-100ms real-time event broadcasting powered by Socket.IO WebSockets",
+        "Dynamic anti-tamper QR code verification preventing screenshot sharing and proxy sign-ins",
+        "Role-Based Access Control (RBAC) for Administrators, Department Heads, and Faculty",
+        "Automated attendance logging, live status indicators, and exportable timestamp audit reports",
+        "Production-grade Nginx reverse proxy configuration handling secure SSL termination and routing"
+      ],
+      image: `${basePath}/facultyattendance.png`,
+      status: "available",
+      detailsLink: "https://employeattendance.vercel.app",
+      metrics: [
+        { value: "Node.js", label: "Backend Environment" },
+        { value: "Socket.IO", label: "Real-Time Updates" },
+        { value: "Nginx", label: "Reverse Proxy Server" },
+        { value: "PostgreSQL", label: "Database Engine" }
+      ]
+    },
+    {
+      id: "marketplace",
+      title: "Marketplace",
+      role: "Full Stack Developer",
+      company: "Developer Challenge",
+      timeline: "November 2026",
+      industry: "E-Commerce",
+      description: "A neighborhood marketplace with photo listings, search, category browsing, and buyer inquiries. Stripe Connect supports seller onboarding and checkout in its sandbox.",
+      features: [
+        "Photo listings with keyword search and category filters",
+        "Buyer inquiries stored privately for administrative review",
+        "Stripe Connect sandbox onboarding and hosted checkout",
+        "Listing reservations during checkout and verified webhooks that finalize orders"
+      ],
+      image: `${basePath}/marketplace (2).png`,
+      status: "available",
+      detailsLink: "https://marketplace-lyart-three.vercel.app/",
+      githubLink: "https://github.com/donclaine123/MarketPlace",
+      metrics: [
+        { value: "Next.js", label: "Web Framework" },
+        { value: "TypeScript", label: "Language" },
+        { value: "Supabase", label: "Database and Storage" },
+        { value: "Stripe Connect", label: "Sandbox Payments" }
+      ]
+    },
+    {
+      id: "job-tracker",
+      title: "JobTracker",
+      role: "Full Stack Developer",
+      company: "Personal Project",
+      timeline: "November 2026",
+      industry: "Productivity",
+      description: "A private dashboard for tracking job applications, updating statuses directly in the table, and keeping notes in one place.",
+      features: [
+        "Inline editing with keyboard shortcuts, plus filters and sorting",
+        "Email or username sign-in through Supabase Auth",
+        "PostgreSQL row level security that limits users to their own applications",
+        "A fictional sample dashboard for signed out visitors and SQL tests for access policies"
+      ],
+      image: `${basePath}/JobtTracker.png`,
+      status: "available",
+      detailsLink: "https://alex-jobtracker.vercel.app/",
+      githubLink: "https://github.com/donclaine123/JobTracker",
+      metrics: [
+        { value: "Next.js", label: "Web Framework" },
+        { value: "TypeScript", label: "Language" },
+        { value: "Tailwind CSS", label: "Styling" },
+        { value: "Supabase", label: "Authentication and Database" }
+      ]
+    },
+    {
       id: "ecart",
       title: "Ecart — Modern E-Commerce Platform",
       role: "Full Stack Developer",
@@ -212,30 +289,53 @@ export default function Projects() {
       ]
     },
     {
-      id: "qr-attendance",
-      title: "QR Code Attendance & Monitoring System",
-      role: "Lead Full Stack Developer",
-      company: "Thesis Project • St. Clare College",
-      timeline: "January – May 2026",
-      industry: "Real-time Monitoring",
-      description: "Faculty attendance tracking was a manual, paper-based bottleneck. I engineered a real-time QR Code ecosystem that transformed the workflow into a secure, instant monitoring system.",
-      problem: "Faculty attendance tracking in academic institutions previously relied on manual pen-and-paper sign-ins and biometric queues. This caused administrative delays, lack of live visibility, proxy sign-ins, and inaccurate attendance records during audits.",
-      solution: "Engineered an end-to-end real-time QR Code monitoring ecosystem. Faculty members scan dynamic verification QR codes, which instantly transmit attendance events through Socket.IO WebSockets directly to an administrative dashboard backed by PostgreSQL.",
+      id: "freedom-wall",
+      title: "Freedom Wall",
+      role: "Full Stack Developer",
+      company: "Personal Project",
+      timeline: "November 2026",
+      industry: "Social Web App",
+      description: "A public message wall where visitors can share short messages and photos without creating an account. The feed updates as new posts arrive.",
       features: [
-        "Sub-100ms real-time event broadcasting powered by Socket.IO WebSockets",
-        "Dynamic anti-tamper QR code verification preventing screenshot sharing and proxy sign-ins",
-        "Role-Based Access Control (RBAC) for Administrators, Department Heads, and Faculty",
-        "Automated attendance logging, live status indicators, and exportable timestamp audit reports",
-        "Production-grade Nginx reverse proxy configuration handling secure SSL termination and routing"
+        "Public text and photo posts with a 280 character limit",
+        "Live feed updates through Supabase Realtime",
+        "Photo uploads to Supabase Storage with size and file type validation",
+        "Photo previews and drafts that survive failed submissions"
       ],
-      image: `${basePath}/facultyattendance.png`,
+      image: `${basePath}/freedomwall.png`,
       status: "available",
-      detailsLink: "https://employeattendance.vercel.app",
+      detailsLink: "https://freedomwall-three.vercel.app/",
+      githubLink: "https://github.com/donclaine123/FreedomWall",
       metrics: [
-        { value: "Node.js", label: "Backend Environment" },
-        { value: "Socket.IO", label: "Real-Time Updates" },
-        { value: "Nginx", label: "Reverse Proxy Server" },
-        { value: "PostgreSQL", label: "Database Engine" }
+        { value: "Next.js", label: "Web Framework" },
+        { value: "TypeScript", label: "Language" },
+        { value: "Tailwind CSS", label: "Styling" },
+        { value: "Supabase", label: "Database, Storage, and Realtime" }
+      ]
+    },
+    {
+      id: "little-game-club",
+      title: "The Little Game Club — Tic-Tac-Toe",
+      role: "Full Stack Developer",
+      company: "Personal Project",
+      timeline: "November 2026",
+      industry: "Multiplayer Web Game",
+      description: "A two-player tic-tac-toe game for sharing one screen or playing online in a private room with a join code.",
+      features: [
+        "Local two-player games and private online rooms",
+        "Database validation of moves and live board updates through Supabase Realtime",
+        "Room and player seat recovery after refresh or a dropped connection",
+        "Rematches by mutual agreement, room scores, and scheduled room cleanup"
+      ],
+      image: `${basePath}/tictactoe.png`,
+      status: "available",
+      detailsLink: "https://tictactoe-lake-eta.vercel.app/",
+      githubLink: "https://github.com/donclaine123/TicTacToe",
+      metrics: [
+        { value: "Next.js", label: "Web Framework" },
+        { value: "TypeScript", label: "Language" },
+        { value: "Supabase Realtime", label: "Multiplayer Sync" },
+        { value: "PostgreSQL", label: "Game State" }
       ]
     },
     {
@@ -302,11 +402,12 @@ export default function Projects() {
           {caseStudies.map((cs, idx) => (
             <motion.div
               key={cs.id}
+              id={"project-" + cs.id}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: false, amount: 0.15 }}
               transition={{ duration: 0.6, delay: idx * 0.1 }}
-              className="flex flex-col group"
+              className="flex flex-col group scroll-mt-24"
             >
               {/* Project Preview Image / Card Header - Click triggers detailed modal */}
               <div

@@ -2,42 +2,37 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { CheckCircle2, ShieldCheck, Zap, Database, ArrowUpRight, Cpu } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 export default function Experience() {
   const services = [
     {
       id: "01",
-      title: "Full Stack Web Development",
-      description: "Building end-to-end, high-performance web applications with responsive user interfaces, clean component architecture, and modern frameworks like Next.js, React, and TypeScript.",
-      deliverables: [
-        { label: "Performance", spec: "Sub-second LCP & Lighthouse 95+" },
-        { label: "Architecture", spec: "Strict TypeScript end-to-end contracts" },
-        { label: "Experience", spec: "Zero CLS, responsive mobile-first UI" }
-      ],
-      tags: ["React / Next.js", "TypeScript", "Tailwind CSS", "Responsive UI"]
+      title: "Web & Mobile Application Development",
+      description: "I build responsive web apps with Next.js and TypeScript, and Android apps with React Native and Expo. I use SQLite to keep data available offline.",
+      project: { id: "pocket", name: "Pocket — Penny Journal" },
+      tags: ["Next.js", "TypeScript", "React Native", "Expo", "SQLite"]
     },
     {
       id: "02",
-      title: "Backend & API Engineering",
-      description: "Designing secure, scalable RESTful APIs, handling complex server-side business logic, and implementing robust authentication protocols (JWT / RBAC) using Node.js and Express.",
-      deliverables: [
-        { label: "API Latency", spec: "Sub-100ms response with caching" },
-        { label: "Security", spec: "JWT cookie rotation & RBAC guards" },
-        { label: "Resilience", spec: "Structured error handling & rate limits" }
-      ],
-      tags: ["Node.js", "Express.js", "RESTful APIs", "JWT / RBAC Auth"]
+      title: "Backend APIs & Data Access",
+      description: "I build APIs, design PostgreSQL schemas, and use Supabase Auth and row-level security to keep each user's records private.",
+      project: { id: "job-tracker", name: "JobTracker" },
+      tags: ["REST APIs", "PostgreSQL", "Supabase Auth", "Row-Level Security"]
     },
     {
       id: "03",
-      title: "Database & Real-Time Architecture",
-      description: "Architecting structured relational database schemas with PostgreSQL and MySQL, paired with event-driven, low-latency real-time communication powered by Socket.IO and WebSockets.",
-      deliverables: [
-        { label: "Database", spec: "ACID transactions & indexed schemas" },
-        { label: "Real-Time", spec: "Low-latency WebSocket / Socket.IO rooms" },
-        { label: "Reliability", spec: "Connection pooling & schema migrations" }
-      ],
-      tags: ["Socket.IO", "PostgreSQL", "MySQL", "WebSockets"]
+      title: "Real-Time Systems & Offline Sync",
+      description: "I build live dashboards with Socket.IO and Supabase Realtime, and design workflows that store data locally and sync when connectivity returns.",
+      project: { id: "qr-attendance", name: "QR Code Attendance & Monitoring System" },
+      tags: ["Socket.IO", "Supabase Realtime", "Offline Sync"]
+    },
+    {
+      id: "04",
+      title: "Commerce & Payment Integration",
+      description: "I build checkout flows with Stripe Connect in sandbox mode, reserve listings during checkout, and confirm orders through verified webhooks.",
+      project: { id: "marketplace", name: "Marketplace" },
+      tags: ["Stripe Connect", "Checkout", "Webhooks"]
     }
   ];
 
@@ -72,13 +67,16 @@ export default function Experience() {
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-sans font-black text-black dark:text-white tracking-tight">
             Engineering Competencies
           </h2>
+          <p className="mt-4 mx-auto max-w-lg text-sm sm:text-base leading-relaxed text-zinc-600 dark:text-zinc-300">
+            I build web and mobile apps and handle the work behind them, from database design and authentication to testing and deployment.
+          </p>
         </motion.div>
 
         {/* Competency Rows */}
         <div className="flex flex-col gap-12 sm:gap-16 md:gap-20">
           {services.map((service, idx) => (
             <motion.div
-              key={idx}
+              key={service.id}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: false, amount: 0.15 }}
@@ -95,31 +93,19 @@ export default function Experience() {
                 </h3>
               </div>
 
-              {/* Right Column: Description, Deliverable Standards & Frosted Pills */}
+              {/* Right Column: Description, Project Link & Tags */}
               <div className="w-full md:w-2/3 md:pt-4 lg:pt-6">
                 <p className="text-zinc-600 dark:text-zinc-300 text-sm sm:text-base md:text-lg leading-[1.85] font-medium mb-6 sm:mb-7">
                   {service.description}
                 </p>
 
-                {/* Tangible Engineering Deliverables Cards */}
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3 mb-6 sm:mb-7">
-                  {service.deliverables.map((item, dIdx) => (
-                    <div
-                      key={dIdx}
-                      className="p-3 sm:p-3.5 rounded-xl bg-zinc-50/80 dark:bg-zinc-900/50 border border-zinc-200/80 dark:border-zinc-800/80 group-hover:border-[#B83824]/30 dark:group-hover:border-[#FF5A36]/30 transition-all shadow-xs"
-                    >
-                      <div className="flex items-center gap-1.5 mb-1">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-[#B83824] dark:text-[#FF5A36] shrink-0" />
-                        <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-950 dark:text-zinc-200">
-                          {item.label}
-                        </span>
-                      </div>
-                      <p className="text-[11px] sm:text-xs text-zinc-600 dark:text-zinc-400 font-medium leading-relaxed">
-                        {item.spec}
-                      </p>
-                    </div>
-                  ))}
-                </div>
+                <a
+                  href={"#project-" + service.project.id}
+                  className="mb-6 inline-flex items-center gap-1.5 text-sm font-bold text-[#B83824] dark:text-[#FF5A36] hover:underline"
+                >
+                  {service.project.name}
+                  <ArrowUpRight aria-hidden="true" className="w-4 h-4 shrink-0" />
+                </a>
 
                 {/* Hero-Style Frosted Glass Pill Tags */}
                 <div className="flex flex-wrap gap-2 sm:gap-2.5">

@@ -1,5 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Caacupe+One&display=swap');
 @import "tailwindcss";
+
+@font-face {
+  font-family: "Caacupe One";
+  src: url("./CaacupeOne-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
 
 @custom-variant dark (&:where(.dark, .dark *));
 
